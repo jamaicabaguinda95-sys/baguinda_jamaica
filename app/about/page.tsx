@@ -6,7 +6,7 @@ export const metadata = {
 export default function About() {
   return (
     <section className="mx-auto max-w-2xl px-6 py-10">
-      <h1 className="mb-4 text-3xl font-bold">Contact</h1>
+      <h1 className="mb-4 text-3xl font-bold">About Me</h1>
 
       <p className="text-gray-600 leading-relaxed">
         Hi! i am Jamaica. i am learning web development
