@@ -1,3 +1,5 @@
+import Link from "next/link";
+
 export const metadata = { title: "My Work | Jamaica" };
 
 const myWork = [
@@ -15,6 +17,12 @@ export default function Projects() {
           <li key={item.slug} className="rounded-lg border p-4 shadow-sm">
             <h2 className="text-xl font-semibold">{item.title}</h2>
             <p className="text-gray-600">{item.summary}</p>
+            <Link
+              href={`/projects/${item.slug}`}
+              className="mt-2 inline-block text-blue-600 underline"
+            >
+              View Project
+            </Link>
           </li>
         ))}
       </ul>
